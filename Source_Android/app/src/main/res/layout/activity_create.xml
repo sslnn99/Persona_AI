@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="创建你的 Persona"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <EditText
+        android:id="@+id/etPersonaName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="姓名 (例如：奈奈)"
+        android:inputType="textPersonName"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/etPersonaDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="一句简介 (例如：一只傲娇的猫娘)"
+        android:inputType="text"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/etPersonaPrompt"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:hint="核心设定 (Prompt)，这是 AI 行为的关键..."
+        android:gravity="top"
+        android:inputType="textMultiLine"
+        android:background="@android:drawable/edit_text"
+        android:padding="8dp"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btnAIRecommend"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="AI 推荐人设"
+        android:layout_marginBottom="10dp"/>
+
+    <Button
+        android:id="@+id/btnSavePersona"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="保存"/>
+
+</LinearLayout>
